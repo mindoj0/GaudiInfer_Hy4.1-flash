@@ -1,0 +1,12 @@
+build/
+build-*/
+packs/
+*.g2w
+*.npz
+*.o
+*.so
+*.a
+__pycache__/
+*.pyc
+.DS_Store
+tools/mme_descs_hy4/_tmp_logs/

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect width="760" height="340" rx="8" fill="#0d1117"/>
+<text x="24" y="30" font-size="16" font-weight="600" fill="#f0efec">Hy4.1-flash (220B-A12B) Prefill Throughput (512 to 128K)</text>
+<text x="24" y="50" font-size="12" fill="#c3c2b7">2x Gaudi2 PP-2 · OpenAI API (llm_speedtest, code, T=0.9) · 0-Synapse Direct-SCAL</text>
+<line x1="500" x2="516" y1="45" y2="45" stroke="#f59e0b" stroke-width="2.5"/>
+<circle cx="508" cy="45" r="3" fill="#f59e0b"/>
+<text x="522" y="49" font-size="11" fill="#c3c2b7">C=1</text>
+<line x1="618" x2="634" y1="45" y2="45" stroke="#38bdf8" stroke-width="2.5"/>
+<circle cx="626" cy="45" r="3" fill="#38bdf8"/>
+<text x="640" y="49" font-size="11" fill="#c3c2b7">C=2 (agg)</text>
+<line x1="68.0" x2="736.0" y1="286.0" y2="286.0" stroke="#2b2f36" stroke-width="1"/>
+<text x="60" y="290.0" font-size="11" text-anchor="end" fill="#8b8a83">0</text>
+<line x1="68.0" x2="736.0" y1="233.5" y2="233.5" stroke="#2b2f36" stroke-width="1"/>
+<text x="60" y="237.5" font-size="11" text-anchor="end" fill="#8b8a83">4,000</text>
+<line x1="68.0" x2="736.0" y1="181.0" y2="181.0" stroke="#2b2f36" stroke-width="1"/>
+<text x="60" y="185.0" font-size="11" text-anchor="end" fill="#8b8a83">8,000</text>
+<line x1="68.0" x2="736.0" y1="128.5" y2="128.5" stroke="#2b2f36" stroke-width="1"/>
+<text x="60" y="132.5" font-size="11" text-anchor="end" fill="#8b8a83">12,000</text>
+<line x1="68.0" x2="736.0" y1="76.0" y2="76.0" stroke="#2b2f36" stroke-width="1"/>
+<text x="60" y="80.0" font-size="11" text-anchor="end" fill="#8b8a83">16,000</text>
+<text x="68.0" y="304" font-size="11" text-anchor="middle" fill="#8b8a83">512</text>
+<text x="151.5" y="304" font-size="11" text-anchor="middle" fill="#8b8a83">1K</text>
+<text x="235.0" y="304" font-size="11" text-anchor="middle" fill="#8b8a83">2K</text>
+<text x="318.5" y="304" font-size="11" text-anchor="middle" fill="#8b8a83">4K</text>
+<text x="402.0" y="304" font-size="11" text-anchor="middle" fill="#8b8a83">8K</text>
+<text x="485.5" y="304" font-size="11" text-anchor="middle" fill="#8b8a83">16K</text>
+<text x="569.0" y="304" font-size="11" text-anchor="middle" fill="#8b8a83">32K</text>
+<text x="652.5" y="304" font-size="11" text-anchor="middle" fill="#8b8a83">64K</text>
+<text x="736.0" y="304" font-size="11" text-anchor="middle" fill="#8b8a83">128K</text>
+<text x="402.0" y="328" font-size="11" text-anchor="middle" fill="#c3c2b7">prompt length (tokens)</text>
+<text x="15" y="181.0" font-size="11" text-anchor="middle" fill="#c3c2b7" transform="rotate(-90 15 181.0)">tokens/s</text>
+<polyline fill="none" stroke="#f59e0b" stroke-width="2.4" points="68.0,236.5 151.5,215.6 235.0,188.6 318.5,160.1 402.0,138.9 485.5,117.8 569.0,108.6 652.5,99.7 736.0,100.4"/>
+<circle cx="68.0" cy="236.5" r="3.6" fill="#f59e0b"/>
+<text x="68.0" y="226.5" font-size="11" font-weight="600" text-anchor="middle" fill="#f0efec">3,774</text>
+<circle cx="151.5" cy="215.6" r="3.6" fill="#f59e0b"/>
+<circle cx="235.0" cy="188.6" r="3.6" fill="#f59e0b"/>
+<circle cx="318.5" cy="160.1" r="3.6" fill="#f59e0b"/>
+<circle cx="402.0" cy="138.9" r="3.6" fill="#f59e0b"/>
+<text x="402.0" y="128.9" font-size="11" font-weight="600" text-anchor="middle" fill="#f0efec">11,205</text>
+<circle cx="485.5" cy="117.8" r="3.6" fill="#f59e0b"/>
+<circle cx="569.0" cy="108.6" r="3.6" fill="#f59e0b"/>
+<circle cx="652.5" cy="99.7" r="3.6" fill="#f59e0b"/>
+<text x="652.5" y="89.7" font-size="11" font-weight="600" text-anchor="middle" fill="#f0efec">14,191</text>
+<circle cx="736.0" cy="100.4" r="3.6" fill="#f59e0b"/>
+<text x="736.0" y="90.4" font-size="11" font-weight="600" text-anchor="middle" fill="#f0efec">14,142</text>
+<polyline fill="none" stroke="#38bdf8" stroke-width="2.4" points="68.0,212.5 151.5,178.8 235.0,138.9 318.5,133.1 402.0,119.0 485.5,107.7 569.0,96.7 652.5,92.1 736.0,99.2"/>
+<circle cx="68.0" cy="212.5" r="3.6" fill="#38bdf8"/>
+<circle cx="151.5" cy="178.8" r="3.6" fill="#38bdf8"/>
+<circle cx="235.0" cy="138.9" r="3.6" fill="#38bdf8"/>
+<circle cx="318.5" cy="133.1" r="3.6" fill="#38bdf8"/>
+<circle cx="402.0" cy="119.0" r="3.6" fill="#38bdf8"/>
+<circle cx="485.5" cy="107.7" r="3.6" fill="#38bdf8"/>
+<text x="485.5" y="123.7" font-size="11" font-weight="600" text-anchor="middle" fill="#f0efec">13,581</text>
+<circle cx="569.0" cy="96.7" r="3.6" fill="#38bdf8"/>
+<circle cx="652.5" cy="92.1" r="3.6" fill="#38bdf8"/>
+<text x="652.5" y="108.1" font-size="11" font-weight="600" text-anchor="middle" fill="#f0efec">14,770</text>
+<circle cx="736.0" cy="99.2" r="3.6" fill="#38bdf8"/>
+<text x="736.0" y="115.2" font-size="11" font-weight="600" text-anchor="middle" fill="#f0efec">14,234</text>
+</svg>
